@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ParaRobo Infotech LLP | Building Intelligence Beyond the Ordinary</title>
+  <meta name="description" content="AI-powered automation, custom software, robotics, and enterprise solutions by ParaRobo Infotech LLP, Nagpur." />
+  <meta property="og:title" content="ParaRobo Infotech LLP | Building Intelligence Beyond the Ordinary" />
+  <meta property="og:description" content="AI-powered automation, custom software, robotics, and enterprise solutions by ParaRobo Infotech LLP, Nagpur." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/pararobo-mark.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="ParaRobo Infotech LLP Home">
+        <img src="assets/icons/pararobo-mark.svg" alt="ParaRobo Logo" />
+        <span>PARAROBO</span>
+      </a>
+
+      <nav class="nav-pill" aria-label="Primary Navigation">
+          <a href="index.html" class="nav-link active">HOME</a>
+          <a href="services.html" class="nav-link">SERVICES</a>
+          <a href="about.html" class="nav-link">ABOUT</a>
+          <a href="projects.html" class="nav-link">PROJECT</a>
+          <a href="courses.html" class="nav-link">COURSES</a>
+          <a href="careers.html" class="nav-link">CAREER</a>
+          <a href="contact.html" class="nav-link">CONTACT</a>
+      </nav>
+
+      <a href="contact.html" class="btn btn-primary header-cta">LET'S TALK ↗</a>
+
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile Navigation">
+    <nav class="mobile-nav-list">
+        <a href="index.html" class="nav-link active">HOME</a>
+        <a href="services.html" class="nav-link">SERVICES</a>
+        <a href="about.html" class="nav-link">ABOUT</a>
+        <a href="projects.html" class="nav-link">PROJECT</a>
+        <a href="courses.html" class="nav-link">COURSES</a>
+        <a href="careers.html" class="nav-link">CAREER</a>
+        <a href="contact.html" class="nav-link">CONTACT</a>
+    </nav>
+    <a href="contact.html" class="btn btn-primary" style="width: 100%;">LET'S TALK ↗</a>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">THINK SMARTER. BUILD WHAT'S NEXT.</div>
+          <h1 class="hero-title">
+            Building Intelligence <span class="text-gradient">Beyond the Ordinary.</span>
+          </h1>
+          <p class="hero-sub">
+            We design and engineer intelligent digital experiences where artificial intelligence, software, and immersive interfaces meet.
+          </p>
+          <div class="hero-actions">
+            <a href="contact.html" class="btn btn-primary">Book a free consultation ↗</a>
+            <a href="services.html" class="btn btn-ghost">Explore what we do →</a>
+          </div>
+        </div>
+
+        <!-- Right Side: Interactive 3D ParaRobo Logo -->
+        <div class="hero-visual reveal">
+          <div class="hero-floating-pill">
+            <span class="dot"></span>
+            INTELLIGENCE, IN MOTION
+          </div>
+
+          <div id="logo3dStage" class="logo-3d-stage" aria-label="Interactive 3D ParaRobo Logo">
+            <div class="logo-3d-glow"></div>
+            <svg class="logo-3d-svg" viewBox="0 0 440 440" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="hexStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#22C1DC"/>
+                  <stop offset="50%" stop-color="#3B82F6"/>
+                  <stop offset="100%" stop-color="#6366F1"/>
+                </linearGradient>
+                <linearGradient id="rFace" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#06B6D4"/>
+                  <stop offset="55%" stop-color="#3B82F6"/>
+                  <stop offset="100%" stop-color="#6366F1"/>
+                </linearGradient>
+                <linearGradient id="rDepth" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#1D4ED8"/>
+                  <stop offset="100%" stop-color="#312E81"/>
+                </linearGradient>
+                <linearGradient id="glassFill" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+                  <stop offset="100%" stop-color="#E0F2FE" stop-opacity="0.55"/>
+                </linearGradient>
+              </defs>
+
+              <!-- Rotating Orbital Rings -->
+              <g class="orbit-ring" opacity="0.45">
+                <ellipse cx="220" cy="220" rx="195" ry="96" transform="rotate(-24 220 220)" fill="none" stroke="#93C5FD" stroke-width="1.3" stroke-dasharray="5 6"/>
+                <circle cx="404" cy="176" r="4" fill="#38BDF8"/>
+              </g>
+              <g class="orbit-ring-reverse" opacity="0.4">
+                <ellipse cx="220" cy="220" rx="188" ry="88" transform="rotate(28 220 220)" fill="none" stroke="#A5B4FC" stroke-width="1.3" stroke-dasharray="4 7"/>
+                <circle cx="52" cy="148" r="3.5" fill="#6366F1"/>
+              </g>
+
+              <!-- Back Extruded Hex Prism Layer (3D Depth) -->
+              <polygon points="228,62 362,140 362,296 228,374 94,296 94,140" fill="none" stroke="#CBD5E1" stroke-width="2" opacity="0.7"/>
+              <line x1="220" y1="54" x2="228" y2="62" stroke="#93C5FD" stroke-width="1.5"/>
+              <line x1="354" y1="132" x2="362" y2="140" stroke="#93C5FD" stroke-width="1.5"/>
+              <line x1="354" y1="288" x2="362" y2="296" stroke="#93C5FD" stroke-width="1.5"/>
+              <line x1="220" y1="366" x2="228" y2="374" stroke="#93C5FD" stroke-width="1.5"/>
+              <line x1="86" y1="288" x2="94" y2="296" stroke="#93C5FD" stroke-width="1.5"/>
+              <line x1="86" y1="132" x2="94" y2="140" stroke="#93C5FD" stroke-width="1.5"/>
+
+              <!-- Front Isometric Double Hexagon -->
+              <polygon points="220,54 354,132 354,288 220,366 86,288 86,132" fill="url(#glassFill)" stroke="url(#hexStroke)" stroke-width="4.5"/>
+              <polygon points="220,84 328,147 328,273 220,336 112,273 112,147" fill="none" stroke="url(#hexStroke)" stroke-width="2.2" opacity="0.7"/>
+
+              <!-- Inner Circuit Struts -->
+              <line x1="220" y1="54" x2="220" y2="84" stroke="url(#hexStroke)" stroke-width="2.5"/>
+              <line x1="354" y1="132" x2="328" y2="147" stroke="url(#hexStroke)" stroke-width="2.5"/>
+              <line x1="354" y1="288" x2="328" y2="273" stroke="url(#hexStroke)" stroke-width="2.5"/>
+              <line x1="220" y1="366" x2="220" y2="336" stroke="url(#hexStroke)" stroke-width="2.5"/>
+              <line x1="86" y1="288" x2="112" y2="273" stroke="url(#hexStroke)" stroke-width="2.5"/>
+              <line x1="86" y1="132" x2="112" y2="147" stroke="url(#hexStroke)" stroke-width="2.5"/>
+
+              <!-- 6 Glowing Vertex Nodes -->
+              <circle cx="220" cy="54" r="8" fill="#22C1DC" stroke="#FFFFFF" stroke-width="2.5"/>
+              <circle cx="354" cy="132" r="8" fill="#3B82F6" stroke="#FFFFFF" stroke-width="2.5"/>
+              <circle cx="354" cy="288" r="8" fill="#6366F1" stroke="#FFFFFF" stroke-width="2.5"/>
+              <circle cx="220" cy="366" r="8" fill="#3B82F6" stroke="#FFFFFF" stroke-width="2.5"/>
+              <circle cx="86" cy="288" r="8" fill="#22C1DC" stroke="#FFFFFF" stroke-width="2.5"/>
+              <circle cx="86" cy="132" r="8" fill="#38BDF8" stroke="#FFFFFF" stroke-width="2.5"/>
+
+              <!-- 4 Circuit Traces on Left of "R" (Matching ParaRobo Brand Logo) -->
+              <g stroke="url(#hexStroke)" stroke-width="4" stroke-linecap="round" fill="none">
+                <path d="M148,162 L176,162 L192,174"/>
+                <path d="M138,192 L190,192"/>
+                <path d="M142,222 L190,222"/>
+                <path d="M152,254 L174,254 L190,240"/>
+              </g>
+              <circle cx="144" cy="162" r="5" fill="#22C1DC"/>
+              <circle cx="134" cy="192" r="5" fill="#38BDF8"/>
+              <circle cx="138" cy="222" r="5" fill="#3B82F6"/>
+              <circle cx="148" cy="254" r="5" fill="#6366F1"/>
+
+              <!-- 3D Extruded "R" Shadow Layer -->
+              <path d="M204,154 H260 C286,154 302,170 302,193 C302,213 289,227 268,232 L306,286 H274 L240,235 H228 V286 H204 V154 Z M228,213 H256 C269,213 276,205 276,193 C276,182 269,175 256,175 H228 V213 Z" fill="url(#rDepth)" opacity="0.32" transform="translate(6, 7)"/>
+
+              <!-- 3D Front "R" Face -->
+              <path d="M204,154 H260 C286,154 302,170 302,193 C302,213 289,227 268,232 L306,286 H274 L240,235 H228 V286 H204 V154 Z M228,213 H256 C269,213 276,205 276,193 C276,182 269,175 256,175 H228 V213 Z" fill="url(#rFace)"/>
+            </svg>
+          </div>
+
+          <div class="hero-visual-caption">AI &nbsp;•&nbsp; SOFTWARE &nbsp;•&nbsp; AUTOMATION</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scaling Journey Section -->
+    <section class="section section-subtle">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <div class="eyebrow">OUR GROWTH FRAMEWORK</div>
+          <h2>Want to Scale your Business?</h2>
+          <p>A structured five-stage roadmap designed to turn operational bottlenecks into automated, scalable growth engines.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item left reveal">
+            <span class="timeline-node"></span>
+            <div class="timeline-card">
+              <h3>01. Understand</h3>
+              <p>Deep-dive into your business workflows, customer touchpoints, and technical landscape.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item right reveal">
+            <span class="timeline-node"></span>
+            <div class="timeline-card">
+              <h3>02. Identify</h3>
+              <p>Pinpoint high-ROI opportunities for AI, robotic process automation, and custom software.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item left reveal">
+            <span class="timeline-node"></span>
+            <div class="timeline-card">
+              <h3>03. Build</h3>
+              <p>Engineer resilient, secure, and user-friendly digital products tailored to your goals.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item right reveal">
+            <span class="timeline-node"></span>
+            <div class="timeline-card">
+              <h3>04. Connect</h3>
+              <p>Seamlessly integrate automation pipelines with your existing ERP, CRM, and cloud stack.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item left reveal">
+            <span class="timeline-node"></span>
+            <div class="timeline-card">
+              <h3>05. SCALE</h3>
+              <p>Monitor, optimize, and expand intelligent capabilities as your enterprise grows.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section: How do we work? -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <div class="eyebrow">EXECUTION METHODOLOGY</div>
+          <h2>How do we work?</h2>
+          <p>Transparent, iterative delivery from initial discovery through continuous post-launch evolution.</p>
+        </div>
+
+        <div class="process-grid">
+          <article class="card process-card reveal">
+            <div class="process-step-num">01</div>
+            <h3>Discover</h3>
+            <p>Stakeholder workshops, requirement gathering, and feasibility assessment to define clear success metrics.</p>
+          </article>
+          <article class="card process-card reveal">
+            <div class="process-step-num">02</div>
+            <h3>Plan</h3>
+            <p>System architecture blueprints, milestone roadmaps, and resource planning for predictable delivery.</p>
+          </article>
+          <article class="card process-card reveal">
+            <div class="process-step-num">03</div>
+            <h3>Design</h3>
+            <p>High-fidelity UI/UX prototypes focused on clarity, accessibility, and modern visual hierarchy.</p>
+          </article>
+          <article class="card process-card reveal">
+            <div class="process-step-num">04</div>
+            <h3>Develop</h3>
+            <p>Clean, modular code across AI models, automation bots, web platforms, and cloud infrastructure.</p>
+          </article>
+          <article class="card process-card reveal">
+            <div class="process-step-num">05</div>
+            <h3>Test</h3>
+            <p>Automated QA, security checks, and performance benchmarking to guarantee production reliability.</p>
+          </article>
+          <article class="card process-card reveal">
+            <div class="process-step-num">06</div>
+            <h3>Deploy &amp; Evolve</h3>
+            <p>Zero-downtime rollout, team onboarding, and continuous feature upgrades backed by analytics.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section class="section section-subtle">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <div class="eyebrow">ENGINEERING TOOLKIT</div>
+          <h2>Technologies we Use</h2>
+          <p>Proven modern frameworks, cloud platforms, and AI ecosystems powering our client deployments.</p>
+        </div>
+
+        <div class="tech-grid reveal">
+          <div class="tech-item">
+            <div class="tech-icon" style="background: #E34F26;">HTML5</div>
+            <span>HTML5</span>
+          </div>
+          <div class="tech-item">
+            <div class="tech-icon" style="background: #1572B6;">CSS3</div>
+            <span>CSS3</span>
+          </div>
+          <div class="tech-item">
+            <div class="tech-icon" style="background: #F7DF1E; color: #111827;">JS</div>
+            <span>JavaScript</span>
+          </div>
+          <div class="tech-item">
+            <div class="tech-icon" style="background: #339933;">Node</div>
+            <span>Node.js</span>
+          </div>
+          <div class="tech-item">
+            <div class="tech-icon" style="background: #0EA5E9;">React</div>
+            <span>React</span>
+          </div>
+          <div class="tech-item">
+            <div class="tech-icon" style="background: #3776AB;">Py</div>
+            <span>Python &amp; AI</span>
+          </div>
+          <div class="tech-item">
+            <div class="tech-icon" style="background: #2496ED;">Cloud</div>
+            <span>Cloud &amp; Docker</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-link">
+            <img src="assets/icons/pararobo-mark.svg" alt="ParaRobo Logo" />
+            <span>PARAROBO</span>
+          </a>
+          <p>Transform your business with AI-powered automation solutions designed for speed, productivity, and growth.</p>
+          <div class="footer-social-label">Connect with Us</div>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="LinkedIn">in</a>
+            <a href="#" class="social-btn" aria-label="X / Twitter">𝕏</a>
+            <a href="#" class="social-btn" aria-label="Instagram">IG</a>
+            <a href="mailto:info@pararobo.in" class="social-btn" aria-label="Email">@</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Our Enterprise Solutions</h4>
+          <ul class="footer-links">
+            <li><a href="projects.html#alpha">Alpha</a></li>
+            <li><a href="projects.html#canary">Canary</a></li>
+            <li><a href="projects.html#examrobo">ExamRobo</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Help Desk</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="contact.html#faqs">FAQ's</a></li>
+            <li><a href="tel:+919028603666">+91 9028603666</a></li>
+            <li><a href="mailto:info@pararobo.in">info@pararobo.in</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 ParaRobo Infotech LLP. All Rights Reserved.</span>
+        <span>Innovate | Automate | Elevate — Nagpur, India</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  
+</body>
+</html>

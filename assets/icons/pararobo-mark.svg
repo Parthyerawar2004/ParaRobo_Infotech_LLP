@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="prGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22C1DC"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="url(#prGrad)" stroke-width="2.5" fill="#F4F8FF"/>
+  <polygon points="32,11 50,21.5 50,42.5 32,53 14,42.5 14,21.5" stroke="url(#prGrad)" stroke-width="1.4" opacity="0.65" fill="none"/>
+  <circle cx="32" cy="4" r="3" fill="#22C1DC"/>
+  <circle cx="56" cy="18" r="3" fill="#3B82F6"/>
+  <circle cx="56" cy="46" r="3" fill="#6366F1"/>
+  <circle cx="32" cy="60" r="3" fill="#3B82F6"/>
+  <circle cx="8" cy="46" r="3" fill="#22C1DC"/>
+  <circle cx="8" cy="18" r="3" fill="#38BDF8"/>
+  <path d="M26 22H36C40 22 42.5 24.4 42.5 28C42.5 31 40.5 33.2 37.5 33.8L43 42H37.8L32.8 34.4H30.2V42H26V22ZM30.2 30.8H35.5C37.4 30.8 38.4 29.8 38.4 28.2C38.4 26.6 37.4 25.6 35.5 25.6H30.2V30.8Z" fill="url(#prGrad)"/>
+  <line x1="18" y1="26" x2="24" y2="26" stroke="#22C1DC" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="17" y1="32" x2="24" y2="32" stroke="#3B82F6" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="18" y1="38" x2="24" y2="38" stroke="#6366F1" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="17" cy="26" r="1.6" fill="#22C1DC"/>
+  <circle cx="16" cy="32" r="1.6" fill="#3B82F6"/>
+  <circle cx="17" cy="38" r="1.6" fill="#6366F1"/>
+</svg>
