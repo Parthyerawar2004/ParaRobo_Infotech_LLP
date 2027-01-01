@@ -91,4 +91,22 @@ document.addEventListener('DOMContentLoaded', () => {
       node.addEventListener('mouseenter', () => activateNode(node));
     });
   }
+
+  // 6. Seamless Rotating Tech Stack Marquee + Pause on Card Hover
+  const techTrack = document.getElementById('techTrack');
+  if (techTrack) {
+    // Duplicate items once for a seamless -50% infinite loop
+    const originalCards = Array.from(techTrack.children);
+    originalCards.forEach((card) => {
+      const clone = card.cloneNode(true);
+      clone.setAttribute('aria-hidden', 'true');
+      techTrack.appendChild(clone);
+    });
+
+    // Pause when hovering any card, resume when moving away
+    techTrack.querySelectorAll('.tech-item').forEach((card) => {
+      card.addEventListener('mouseenter', () => techTrack.classList.add('paused'));
+      card.addEventListener('mouseleave', () => techTrack.classList.remove('paused'));
+    });
+  }
 });
