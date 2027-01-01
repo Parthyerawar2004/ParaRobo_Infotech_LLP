@@ -1,9 +1,9 @@
 /* ==========================================================================
-   pages.css — Page-Specific Layouts & Interactive Components
+    pages.css — Page-Specific Layouts & Interactive Components
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
-   PAGE 1: HOME (index.html)
+    PAGE 1: HOME (index.html)
    -------------------------------------------------------------------------- */
 .hero {
   padding: 56px 0 88px;
@@ -285,54 +285,103 @@
   color: var(--text-secondary);
 }
 
-/* Tech Stack Grid */
-.tech-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
-  gap: 18px;
+/* Tech Stack Rotating Marquee */
+.tech-marquee {
+  position: relative;
+  overflow: hidden;
+  padding: 16px 0;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    #000 8%,
+    #000 92%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    #000 8%,
+    #000 92%,
+    transparent 100%
+  );
+}
+
+.tech-track {
+  display: flex;
+  align-items: stretch;
+  gap: 20px;
+  padding-right: 20px;
+  width: max-content;
+  animation: techScroll 34s linear infinite;
+  will-change: transform;
+}
+
+/* Pause rotation when hovering any card */
+.tech-track:has(.tech-item:hover),
+.tech-track.paused {
+  animation-play-state: paused;
 }
 
 .tech-item {
+  flex: 0 0 156px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 10px;
-  padding: 22px 16px;
-  background: var(--grad-surface);
+  gap: 12px;
+  padding: 24px 16px;
+  background: #FFFFFF;
   border: 1px solid var(--border-light);
   border-radius: var(--radius-md);
-  box-shadow: var(--shadow-sm), inset 0 1px 0 var(--glass-highlight);
-  filter: grayscale(70%);
-  opacity: 0.88;
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  filter: grayscale(85%);
+  opacity: 0.85;
   transition: filter var(--transition-base), opacity var(--transition-base), transform var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.tech-item img {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+  transition: transform var(--transition-base);
+}
+
+.tech-item span {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  text-align: center;
 }
 
 .tech-item:hover {
   filter: grayscale(0%);
   opacity: 1;
-  transform: translateY(-6px) rotateX(3deg);
+  transform: translateY(-4px);
   border-color: var(--border-blue);
-  box-shadow: var(--shadow-lg), 0 0 22px rgba(56, 189, 248, 0.14);
+  box-shadow: var(--shadow-md);
 }
 
-.tech-icon {
-  width: 44px;
-  height: 44px;
-  border-radius: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-heading);
-  font-weight: 800;
-  font-size: 0.95rem;
-  color: #FFFFFF;
+.tech-item:hover img {
+  transform: scale(1.1);
 }
 
-.tech-item span {
-  font-size: 0.88rem;
-  font-weight: 600;
-  color: var(--text-primary);
+@keyframes techScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tech-track {
+    animation: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+  }
 }
 
 /* --------------------------------------------------------------------------
