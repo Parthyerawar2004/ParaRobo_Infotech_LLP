@@ -52,7 +52,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 4. Interactive 3D ParaRobo Logo Mouse-Tilt Parallax (Home Page)
   const logoStage = document.getElementById('logo3dStage');
-  if (logoStage && window.matchMedia('(pointer: fine)').matches) {
+  if (logoStage && window.matchMedia('(pointer: fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     logoStage.addEventListener('mousemove', (e) => {
       const rect = logoStage.getBoundingClientRect();
       const x = (e.clientX - rect.left) / rect.width - 0.5;
@@ -64,6 +64,24 @@ document.addEventListener('DOMContentLoaded', () => {
 
     logoStage.addEventListener('mouseleave', () => {
       logoStage.style.transform = 'rotateX(0deg) rotateY(0deg)';
+    });
+  }
+
+  // 4b. Subtle 3D Hover Tilt for Cards (Desktop, Motion-Safe)
+  const tiltCards = document.querySelectorAll('.card, .timeline-card, .tech-item, .client-card');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduceMotion && window.matchMedia('(pointer: fine)').matches) {
+    tiltCards.forEach((card) => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        card.style.transform = `perspective(900px) translateY(-6px) rotateX(${(-y * 5).toFixed(2)}deg) rotateY(${(x * 5).toFixed(2)}deg)`;
+      });
+
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = '';
+      });
     });
   }
 
